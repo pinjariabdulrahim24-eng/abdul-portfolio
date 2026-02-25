@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Rahim | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+/* NAVIGATION */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    backdrop-filter:blur(10px);
+}
+
+nav h2{
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00f2fe;
+}
+
+/* HERO SECTION */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px 10%;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+/* PROFILE IMAGE */
+.profile{
+    width:300px;
+    height:300px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.profile img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* HERO TEXT */
+.hero-text h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero-text span{
+    color:#00f2fe;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+    max-width:450px;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#00f2fe;
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* SECTION */
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:32px;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,0.15);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#00000030;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+    .hero-text h1{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Abdul Rahim</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <div class="profile">
+        <img src="profile.jpg" alt="Abdul Rahim">
+    </div>
+
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Abdul Rahim</span></h1>
+        <p>
+            BSc Computers student passionate about software development, 
+            UI/UX design and data visualization. I love building clean and 
+            user-friendly digital experiences.
+        </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Education</h3>
+            <p>BSc Computers – 74%</p>
+            <p>Intermediate – 69%</p>
+            <p>S.S.C – 10 GPA</p>
+        </div>
+
+        <div class="card">
+            <h3>Internships</h3>
+            <p>Power BI Internship</p>
+            <p>UI/UX Design Internship</p>
+            <p>E-Waste Awareness Campaign</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>C, Java, Python</p>
+        </div>
+
+        <div class="card">
+            <h3>Web</h3>
+            <p>HTML, CSS</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>MySQL, Power BI, AWS</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Power BI Dashboards</h3>
+            <p>Built interactive dashboards and KPI reports.</p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Designed app and website wireframes with usability testing.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="cards">
+        <div class="card">
+            <p>Email: pinjariabdulrahim42@gmail.com</p>
+            <p>Phone: 9989002954</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Abdul Rahim | All Rights Reserved
+</footer>
+
+</body>
+</html>
